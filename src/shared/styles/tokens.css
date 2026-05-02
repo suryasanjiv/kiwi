@@ -1,0 +1,22 @@
+:root {
+  /* Surfaces */
+  --bg: #FFFFFF;
+  --surface: #F5F6F7;
+  --surface-2: #ECEEF0;
+
+  /* Borders */
+  --border: #E0E3E6;
+  --border-mid: #CDD2D8;
+
+  /* Accent — Citrus */
+  --accent: #C8D944;
+  --accent-dark: #8A9A00;
+  --accent-faint: #F8FAE8;
+  --accent-faint-2: #F0F3CC;
+
+  /* Text */
+  --text-primary: #1E2428;
+  --text-secondary: #5A6370;
+  --text-tertiary: #9AA3AD;
+  --text-on-accent: #2A2A00;
+}
